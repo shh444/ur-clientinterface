@@ -4,6 +4,11 @@ A compact **partner-facing example** for understanding and using the Universal R
 
 > This repository is **not an official Universal Robots SDK or product**. It is a practical reference project for partners who want to inspect Client Interface traffic, read live values from Python, explore robot messages, and enrich detected error codes with a local SQLite database.
 
+## 📚 Documentation
+
+👉 https://shh444.github.io/ur-clientinterface/
+
+---
 ## What this repository is for
 
 This repository brings four things together in one place:
