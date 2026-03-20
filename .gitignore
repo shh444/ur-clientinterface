@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Runtime output
+runtime/
+
+# Sphinx build output
+docs/_build/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

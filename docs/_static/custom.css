@@ -1,0 +1,83 @@
+:root {
+  --partner-accent: #2563eb;
+  --partner-accent-soft: rgba(37, 99, 235, 0.08);
+  --partner-border: rgba(100, 116, 139, 0.22);
+}
+
+.hero {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--partner-border);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(15, 23, 42, 0.02));
+  margin: 0 0 1.25rem 0;
+}
+
+.hero h1,
+.hero h2,
+.hero p {
+  margin: 0.25rem 0;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--partner-accent-soft);
+  color: var(--partner-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 0.65rem;
+  margin: 0 0 1rem 0;
+  flex-wrap: wrap;
+}
+
+.lang-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--partner-border);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.lang-chip.active {
+  background: var(--partner-accent);
+  border-color: var(--partner-accent);
+  color: white !important;
+}
+
+.screenshot,
+.bd-content img {
+  border-radius: 14px;
+  border: 1px solid var(--partner-border);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.sd-card {
+  border-radius: 16px;
+}
+
+.sd-card .sd-card-title {
+  font-weight: 700;
+}
+
+.note-compact {
+  margin-top: 0.5rem;
+}
+
+.highlight pre {
+  border-radius: 12px;
+}
+
+table.docutils {
+  border-radius: 12px;
+  overflow: hidden;
+}

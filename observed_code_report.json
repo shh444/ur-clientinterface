@@ -1,0 +1,35 @@
+[
+  {
+    "code": "C204A7",
+    "seen_count": 2,
+    "first_seen": "2026-03-20T06:26:28.410+00:00",
+    "last_seen": "2026-03-20T06:26:28.416+00:00",
+    "group_code": "C204",
+    "group_title": "Path sanity check failed",
+    "description": "Robot approaching singularity - Acceleration threshold failed",
+    "explanation": null,
+    "suggestion": null
+  },
+  {
+    "code": "C173A0",
+    "seen_count": 1,
+    "first_seen": "2026-03-20T06:26:28.387+00:00",
+    "last_seen": "2026-03-20T06:26:28.387+00:00",
+    "group_code": "C173",
+    "group_title": "Robot motion causes too high joint torques",
+    "description": "Base.",
+    "explanation": "Exceeding joint torque ranges may damage robot hardware",
+    "suggestion": "Reduce accelerations in the robot motions around where the error was discovered. You can use the script command \"pause_on_error_code()\" to make the robot stop when this warning occurs, to identify which motion causes the warning"
+  },
+  {
+    "code": "C173A1",
+    "seen_count": 1,
+    "first_seen": "2026-03-20T06:26:28.394+00:00",
+    "last_seen": "2026-03-20T06:26:28.394+00:00",
+    "group_code": "C173",
+    "group_title": "Robot motion causes too high joint torques",
+    "description": "Shoulder.",
+    "explanation": "Exceeding joint torque ranges may damage robot hardware",
+    "suggestion": "Reduce accelerations in the robot motions around where the error was discovered. You can use the script command \"pause_on_error_code()\" to make the robot stop when this warning occurs, to identify which motion causes the warning"
+  }
+]

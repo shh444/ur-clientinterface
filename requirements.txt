@@ -1,0 +1,8 @@
+# Application runtime
+# The application itself is standard-library based.
+# Sphinx packages are included here so one install step also enables local docs builds.
+
+sphinx>=8.2,<9
+pydata-sphinx-theme>=0.16,<1
+sphinx-design>=0.6,<1
+sphinx-copybutton>=0.5,<1
